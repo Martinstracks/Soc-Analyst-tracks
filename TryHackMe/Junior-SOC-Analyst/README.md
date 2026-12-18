@@ -457,3 +457,22 @@ Here is a summary of the phases I learned and how they apply to an attack lifecy
 
 
 
+## Unified Kill Chain
+
+
+This room helped me understand how cyberattacks happen, from the initial foothold an attacker gains to how they move through a network and eventually achieve their objectives.
+
+### What I Learned
+- The different stages of a cyberattack and how they connect. (18 unified kill chain)
+- What a Kill Chain is and why it matters in cybersecurity.
+- The importance of threat modelling in identifying potential security risks.
+- **Goal In:** How attackers gain an initial foothold.
+- **Goal Through:** How attackers propagate across a network.
+- **Goal Out:** How attackers carry out their intended objectives.
+
+### My Takeaway
+One thing I took away from this room is that understanding how attackers think and operate is just as important as knowing how to defend a system.
+
+Every room I complete gives me a better understanding of the cybersecurity landscape and helps me build my skills step by step.
+
+
