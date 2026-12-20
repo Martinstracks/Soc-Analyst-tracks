@@ -476,3 +476,16 @@ One thing I took away from this room is that understanding how attackers think a
 Every room I complete gives me a better understanding of the cybersecurity landscape and helps me build my skills step by step.
 
 
+
+
+### MITRE Room (TryHackMe) — What I Learnt
+
+Just wrapped up the **MITRE** room, and the biggest shift for me was seeing how all these frameworks fit together in real life instead of sitting in silos. Most of the time I spent digging into actual pages—checking procedure notes, analytic detail views, and graphs—because summary tables rarely tell the full story.
+
+#### Stuff That Actually Stuck
+- **TTPs outlast IOCs:** IPs, domains, and hashes rotate constantly. Behavioral TTPs (tactics, techniques, and procedures) force attackers to retool, which is why they're a much better anchor for detections and hunting.
+- **Scope matters when mapping:** Working through **Mustang Panda (`G0129`)**, **APT33 (`G0064`)**, and **[Pupy (`S0192`)](https://attack.mitre.org/software/S0192/)** reminded me not to guess IDs on autopilot—for example, profiling lures (`T1598.003`) aren't the same as initial-access phishing (`T1566`), and cloud account abuse (`T1078.004`) needs its own lens.
+- **From alerts to fixes:** Linking behaviors to controls like **User Account Management (`M1018`)** and cloud detection strategy **`DET0546`** makes threat intel feel actionable instead of academic.
+- **Analytics + defenses:** In **[MITRE CAR](https://car.mitre.org/analytics/CAR-2019-07-001/)** (`CAR-2019-07-001`, Access Permission Modification), pivoting to the detail view showed the **Defense Evasion** (`TA0005`) mapping, `D3-SFA`, and real telemetry angles (Windows `4670`/Sysmon, Linux `chmod`, Splunk, Logpoint).
+- **Beyond classic IT:** Browsing **[D3FEND](https://d3fend.mitre.org/dao/artifact/d3f:NetworkTraffic/)** (`d3f:NetworkTraffic` and `Detect`/`Isolate` neighbors), **[AADAPT](https://aadapt.mitre.org/)** (blockchain/digital asset techniques like `ADT3013` and `ADT3025`), and **[ATLAS](https://atlas.mitre.org/techniques/AML.T0068)** (LLM prompt obfuscation) showed how the same mental model stretches into newer attack surfaces.
+
